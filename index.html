@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniRed Social</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- LOGIN -->
+  <div id="login-screen" class="screen">
+    <h1>🔐 Inicia Sesión</h1>
+    <input type="text" id="username" placeholder="Usuario (alice, bob, carol)">
+    <input type="password" id="password" placeholder="Contraseña (123)">
+    <button id="login-btn">Entrar</button>
+  </div>
+
+  <!-- FEED -->
+  <div id="feed-screen" class="screen hidden">
+    <header>
+      <h2 id="welcome"></h2>
+      <button id="logout-btn">Cerrar sesión</button>
+    </header>
+
+    <section id="create-post">
+      <textarea id="post-content" placeholder="¿Qué estás pensando?" rows="3"></textarea>
+      <button id="post-btn">Publicar</button>
+    </section>
+
+    <main id="posts-container"></main>
+
+    <aside id="notifications">
+      <h3>🔔 Notificaciones <span id="notif-count" class="notif-badge hidden">0</span></h3>
+      <ul id="notif-list"></ul>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
